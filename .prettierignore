@@ -1,0 +1,9 @@
+/.vscode
+/.idea
+/.vscode-test
+/*.log
+*.env
+.env
+.env.*
+./dist
+/node_modules
